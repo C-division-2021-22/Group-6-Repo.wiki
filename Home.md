@@ -2,3 +2,4 @@
 | Sr.no | Name | Branch | Hobby | Address | Photo |
 |-------|------|--------|-------|---------|-------|
 |1|Harshavardhan Sondakar|computer science|Editing|Belgaum|
+|2|Suraj.S.Desai|computer science|playing football,planting trees|Belgaum|
