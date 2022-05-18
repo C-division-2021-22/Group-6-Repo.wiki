@@ -1,7 +1,5 @@
-
-
-
 # Introduction To Group 6
+## Group mentor B G Koujalagi
 | Sr.no | Name | Branch | Hobbies | Address | Photo |
 |-------|------|--------|-------|---------|-------|
 |1|Harshavardhan Sondakar|computer science|Playing Football, Editing|Belgaum|![WhatsApp Image 2022-05-16 at 11 08 50 AM](https://user-images.githubusercontent.com/76622454/168526855-b402c6d8-0e70-4422-89af-10836e571188.jpeg)
