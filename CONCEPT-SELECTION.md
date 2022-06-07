@@ -1,1 +1,5 @@
-# 3.1 weightage
+# 3.1
+|Objectives|weights|
+|---------|--------|
+|Ease of use|       |
+|cost|
