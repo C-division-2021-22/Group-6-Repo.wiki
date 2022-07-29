@@ -1,4 +1,4 @@
-*Bottom Part:-
+*Bottom Part :-
 * * * 
  (1).M1=m1+m2+m3+2Mr+Mb
 * * * 
@@ -30,7 +30,7 @@ then,
     =32.16x10^-3kg.
   
 * * * 
-->Net Mass Will Be:-
+->Net Mass Will Be :-
 * * * 
 M1=m1+m2+m3+2Mr+Mb
   =(9.2x10^-30+(0.24981)+(41.1x10^-3)+2x(4.18933x10^-3)+(32.16x10^-3)
